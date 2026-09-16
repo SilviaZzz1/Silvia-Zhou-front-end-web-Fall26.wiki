@@ -1,0 +1,5 @@
+Thinking about someone else’s path through my website made me realize that I wasn’t just putting information on different pages. I had to think about what would make someone curious enough to click and continue. For my mango sticky rice website, I used choices like choosing a ripe or sour mango instead of just writing “next page.” This made the links feel like part of the experience rather than just navigation.
+
+When I mapped out the pages, I also realized that the order someone sees information can completely change the experience. Different choices can lead to different results, and visitors don’t necessarily have to experience the website in the same way. I also noticed that something that feels obvious to me as the person who made the website might not be obvious to someone visiting it for the first time. Because of this, I tried to make the link text clear while still making it playful.
+
+After making this project, I started noticing links on other websites differently. Navigation is not only about getting from one page to another. The words, choices, and placement of links can guide how someone explores a website and even affect the story they experience.
