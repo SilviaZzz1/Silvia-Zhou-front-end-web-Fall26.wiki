@@ -1,7 +1,4 @@
-Week 03 
-
 This week I used the same “How to Fry an Egg” content and made two versions with different CSS.
-
 Version 1: Calm Egg
 I wanted this version to feel quiet, simple, and slow. I used a cream background, serif font, thin borders, and more empty space.
 
