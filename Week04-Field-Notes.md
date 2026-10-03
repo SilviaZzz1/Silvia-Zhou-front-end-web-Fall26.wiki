@@ -8,4 +8,4 @@ When I resized the browser, the biggest change was the number of columns. On a w
 
 One thing I broke while experimenting was the spacing. When the gap was too small in every section, the page felt overloaded from the beginning, so there was no progression. I changed it so the earlier sections have more space and the final section has a much smaller gap. This made the transition from calm to overload much clearer.
 
-Flexbox Froggy also helped me understand that properties like justify-content affect how the children are distributed inside the container, rather than styling the children themselves. That made it easier for me to think about the container first when something in my layout was not behaving the way I expected.
+Flexbox Froggy also helped me understand that properties like justify content affect how the children are distributed inside the container, rather than styling the children themselves. That made it easier for me to think about the container first when something in my layout was not behaving the way I expected.
