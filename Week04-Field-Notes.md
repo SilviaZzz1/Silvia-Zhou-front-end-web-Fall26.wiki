@@ -1,0 +1,11 @@
+This week I started thinking more about the relationship between elements instead of styling every element separately. In my Notification Overload page, I realized that I could communicate the feeling of overload just by changing the number of notifications, the space between them, and how they are arranged. I started with one notification with a lot of empty space, then gradually added more notifications and made the gaps smaller. This made the page feel more crowded without needing to change every notification individually.
+
+I used both Flexbox and Grid and started to understand the difference between them. Flexbox felt easier when I wanted a few notifications to sit next to each other in one direction. Grid was much easier when I had many notifications and wanted them organized into rows and columns.
+
+I also added interaction to the notifications. The later notifications vibrate at different speeds to make the overload section feel more chaotic. Users can click notifications individually to remove them, or use the Clear All button. When everything is removed, all of the movement stops and “finally, quiet.” appears in the center. I liked the contrast between the crowded moving layout and the empty final screen.
+
+When I resized the browser, the biggest change was the number of columns. On a wide screen, the overload section has four columns. On a medium screen it changes to two, and on a narrow screen it becomes one column. I expected the narrow layout to feel broken, but it actually made the notifications feel even more overwhelming because they take up more vertical space.
+
+One thing I broke while experimenting was the spacing. When the gap was too small in every section, the page felt overloaded from the beginning, so there was no progression. I changed it so the earlier sections have more space and the final section has a much smaller gap. This made the transition from calm to overload much clearer.
+
+Flexbox Froggy also helped me understand that properties like justify-content affect how the children are distributed inside the container, rather than styling the children themselves. That made it easier for me to think about the container first when something in my layout was not behaving the way I expected.
