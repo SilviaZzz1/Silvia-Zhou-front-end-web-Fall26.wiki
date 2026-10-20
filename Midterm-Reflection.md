@@ -1,0 +1,7 @@
+For my midterm, I designed and built my personal portfolio website. My original design was created in Figma, so one of the biggest challenges was translating a fixed visual design into a website that could actually respond to different screen sizes.
+
+During the process, I realized that a design that looks good in Figma does not always work exactly the same way in the browser. I had to adjust spacing, image sizes, typography, and the layout several times. I also thought more carefully about how the portfolio should feel when someone actually visits it, rather than only how it looks as a static design.
+
+Feedback from other people was especially helpful. Some elements that felt clear or appropriately sized to me were too large or distracting to other visitors. This made me realize that testing with other people can reveal problems that I stop noticing after looking at my own design for too long.
+
+Overall, I learned that building a website is a process of constant adjustment. The finished website is not exactly the same as my original design, but I think the changes made it more usable and responsive. The biggest thing I learned is that web design is not only about creating a visual composition—it is also about thinking about how the design behaves when different people encounter and interact with it.
