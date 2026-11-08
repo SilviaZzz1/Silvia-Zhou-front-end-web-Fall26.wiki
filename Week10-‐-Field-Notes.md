@@ -16,4 +16,4 @@ I was also interested in how a simple interaction could transform an ordinary se
 
 ### Source
 
-[[Wikipedia API](https://www.mediawiki.org/wiki/API:Main_page)]
+[Wikipedia API](https://www.mediawiki.org/wiki/API:Main_page)
