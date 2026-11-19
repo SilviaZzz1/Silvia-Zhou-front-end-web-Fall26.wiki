@@ -29,3 +29,5 @@ Which interactive elements actually improve the visitor experience?
 How can I present both the design process and final outcomes clearly?
 
 How can I make the website feel consistent across desktop and mobile?
+
+### [Final Project](https://app.notion.com/p/Final-Front-End-Web-41d3dd0d875080a68781c5f6ca43b618?source=copy_link)
