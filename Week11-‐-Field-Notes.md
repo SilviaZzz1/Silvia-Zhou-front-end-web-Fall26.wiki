@@ -10,6 +10,8 @@ I noticed that changing the order or filtering the data could change which activ
 
 This experiment helped me understand that selection and representation influence interpretation. Even when the numbers stay the same, the choices I make as a designer affect the story visitors take away.
 
+- **Silvia** — [Field Notes11](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week11)
+
 Final Project Development
 
 For my final project, I decided to continue developing my personal portfolio website from the midterm.
