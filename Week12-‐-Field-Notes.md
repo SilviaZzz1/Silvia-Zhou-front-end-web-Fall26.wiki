@@ -1,5 +1,3 @@
-# Week 12 — Components, Characters, and Systems
-
 ## Experiment: Interactive Portfolio Components
 
 For this week's experiment, I designed a reusable project card system for my personal portfolio website. Instead of writing separate HTML structures for every project, I created a custom HTML element called `<project-card>` that can display different project information using a shared template.
