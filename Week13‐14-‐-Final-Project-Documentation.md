@@ -54,5 +54,3 @@ I checked accessibility with numbers instead of guessing, and found problems I h
 - Are seven moving bubbles on the home page too much?
 - Is the quiz a hook or a detour for someone with ninety seconds?
 - Should the two in-progress projects be shown at all?
-
-- **Silvia** — [[Repository](https://github.com/SilviaZzz1/SilviaZhouPortfolio_liquidglass)](https://github.com/SilviaZzz1/SilviaZhouPortfolio_liquidglass)
