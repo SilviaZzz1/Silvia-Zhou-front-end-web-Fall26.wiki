@@ -1,4 +1,4 @@
-## Final Project: Liquid Glass Portfolio
+## Final Project
 
 My final project is my personal portfolio website. In Week 11 and Week 12 I wrote that I would keep developing the portfolio from my midterm. That plan changed, so this page explains what changed and where the project is now.
 
