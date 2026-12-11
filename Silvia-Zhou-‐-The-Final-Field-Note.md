@@ -35,6 +35,6 @@ My final project is a redesigned personal portfolio that brings together my work
 
 The website uses a minimal black-and-white visual system, interactive glass elements, project case studies, and responsive layouts to create a portfolio that feels both professional and personal.
 
-[Presentation Materials:](https://www.figma.com/deck/9Hram9FoBjOAQmXkFxIW6c)
+[Presentation Materials](https://www.figma.com/deck/9Hram9FoBjOAQmXkFxIW6c)
 
-[Course Field Notes From week 1:](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/wiki/Week01-Field-Notes)
+[Course Field Notes From week 1](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/wiki/Week01-Field-Notes)
